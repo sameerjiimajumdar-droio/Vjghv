@@ -1,0 +1,349 @@
+{
+  "build": {
+    "env": [
+      "<string>"
+    ]
+  },
+  "env": [
+    "<string>"
+  ],
+  "inspectorUrl": "<string>",
+  "isInConcurrentBuildsQueue": true,
+  "isInSystemBuildsQueue": true,
+  "projectSettings": {
+    "nodeVersion": "24.x",
+    "buildCommand": "<string>",
+    "devCommand": "<string>",
+    "framework": "blitzjs",
+    "commandForIgnoringBuildStep": "<string>",
+    "installCommand": "<string>",
+    "outputDirectory": "<string>",
+    "speedInsights": {
+      "id": "<string>",
+      "enabledAt": 123,
+      "disabledAt": 123,
+      "canceledAt": 123,
+      "hasData": true,
+      "paidAt": 123
+    },
+    "webAnalytics": {
+      "id": "<string>",
+      "disabledAt": 123,
+      "canceledAt": 123,
+      "enabledAt": 123,
+      "hasData": true
+    }
+  },
+  "aliasAssigned": true,
+  "bootedAt": 123,
+  "buildingAt": 123,
+  "buildSkipped": true,
+  "creator": {
+    "uid": "96SnxkFiMyVKsK3pnoHfx3Hz",
+    "username": "john-doe",
+    "avatar": "<string>"
+  },
+  "public": false,
+  "status": "QUEUED",
+  "id": "dpl_89qyp1cskzkLrVicDaZoDbjyHuDJ",
+  "createdAt": 1540257589405,
+  "readyState": "READY",
+  "name": "my-project",
+  "type": "LAMBDAS",
+  "meta": {},
+  "regions": [
+    "sfo1"
+  ],
+  "url": "my-instant-deployment-3ij3cxz9qr.now.sh",
+  "version": 2,
+  "projectId": "<string>",
+  "plan": "pro",
+  "createdIn": "<string>",
+  "ownerId": "<string>",
+  "routes": [
+    {
+      "src": "<string>",
+      "dest": "<string>",
+      "headers": {},
+      "methods": [
+        "<string>"
+      ],
+      "continue": true,
+      "override": true,
+      "caseSensitive": true,
+      "check": true,
+      "important": true,
+      "status": 123,
+      "has": [
+        {
+          "type": "host",
+          "value": "<string>"
+        }
+      ],
+      "missing": [
+        {
+          "type": "host",
+          "value": "<string>"
+        }
+      ],
+      "mitigate": {
+        "action": "challenge"
+      },
+      "transforms": [
+        {
+          "type": "request.headers",
+          "op": "append",
+          "target": {
+            "key": "<string>"
+          },
+          "args": "<string>",
+          "env": [
+            "<string>"
+          ]
+        }
+      ],
+      "env": [
+        "<string>"
+      ],
+      "locale": {
+        "redirect": {},
+        "cookie": "<string>"
+      },
+      "middlewarePath": "<string>",
+      "middlewareRawSrc": [
+        "<string>"
+      ],
+      "middleware": 123
+    }
+  ],
+  "aliasAssignedAt": 123,
+  "alwaysRefuseToBuild": true,
+  "buildArtifactUrls": [
+    "<string>"
+  ],
+  "builds": [
+    {
+      "use": "<string>",
+      "src": "<string>",
+      "config": {}
+    }
+  ],
+  "readyStateReason": "<string>",
+  "integrations": {
+    "status": "skipped",
+    "startedAt": 123,
+    "completedAt": 123,
+    "skippedAt": 123,
+    "skippedBy": "<string>"
+  },
+  "images": {
+    "sizes": [
+      123
+    ],
+    "qualities": [
+      123
+    ],
+    "domains": [
+      "<string>"
+    ],
+    "remotePatterns": [
+      {
+        "hostname": "<string>",
+        "protocol": "http",
+        "port": "<string>",
+        "pathname": "<string>",
+        "search": "<string>"
+      }
+    ],
+    "localPatterns": [
+      {
+        "pathname": "<string>",
+        "search": "<string>"
+      }
+    ],
+    "minimumCacheTTL": 123,
+    "formats": [
+      "image/avif"
+    ],
+    "dangerouslyAllowSVG": true,
+    "contentSecurityPolicy": "<string>",
+    "contentDispositionType": "inline"
+  },
+  "alias": [],
+  "buildContainerFinishedAt": 123,
+  "initReadyAt": 123,
+  "isFirstBranchDeployment": true,
+  "lambdas": [
+    {
+      "id": "<string>",
+      "output": [
+        {
+          "path": "<string>",
+          "functionName": "<string>"
+        }
+      ],
+      "createdAt": 123,
+      "readyState": "BUILDING",
+      "entrypoint": "<string>",
+      "readyStateAt": 123
+    }
+  ],
+  "ready": 123,
+  "team": {
+    "id": "<string>",
+    "name": "<string>",
+    "slug": "<string>",
+    "avatar": "<string>"
+  },
+  "userAliases": [
+    "sub1.example.com",
+    "sub2.example.com"
+  ],
+  "previewCommentsEnabled": false,
+  "ttyBuildLogs": true,
+  "customEnvironment": {
+    "id": "<string>",
+    "slug": "<string>",
+    "type": "production",
+    "createdAt": 123,
+    "updatedAt": 123,
+    "description": "<string>",
+    "branchMatcher": {
+      "type": "endsWith",
+      "pattern": "<string>"
+    },
+    "domains": [
+      {
+        "name": "<string>",
+        "apexName": "<string>",
+        "projectId": "<string>",
+        "verified": true,
+        "redirect": "<string>",
+        "redirectStatusCode": 307,
+        "gitBranch": "<string>",
+        "customEnvironmentId": "<string>",
+        "updatedAt": 123,
+        "createdAt": 123,
+        "verification": [
+          {
+            "type": "<string>",
+            "domain": "<string>",
+            "value": "<string>",
+            "reason": "<string>"
+          }
+        ]
+      }
+    ],
+    "currentDeploymentAliases": [
+      "<string>"
+    ]
+  },
+  "oomReport": "out-of-memory",
+  "aliasWarning": {
+    "code": "<string>",
+    "message": "<string>",
+    "link": "<string>",
+    "action": "<string>"
+  },
+  "aliasError": null,
+  "aliasFinal": "<string>",
+  "autoAssignCustomDomains": true,
+  "automaticAliases": [
+    "<string>"
+  ],
+  "buildErrorAt": 123,
+  "checksState": "registered",
+  "checksConclusion": "succeeded",
+  "deletedAt": 1540257589405,
+  "defaultRoute": "<string>",
+  "canceledAt": 123,
+  "errorCode": "<string>",
+  "errorLink": "<string>",
+  "errorMessage": "<string>",
+  "errorStep": "<string>",
+  "passiveRegions": [
+    "<string>"
+  ],
+  "gitSource": {
+    "type": "github",
+    "repoId": "<string>",
+    "ref": "<string>",
+    "sha": "<string>",
+    "prId": 123
+  },
+  "originCacheRegion": "<string>",
+  "nodeVersion": "24.x",
+  "project": {
+    "id": "<string>",
+    "name": "<string>",
+    "framework": "<string>"
+  },
+  "prebuilt": true,
+  "readySubstate": "STAGED",
+  "softDeletedByRetention": "true",
+  "source": "cli",
+  "target": null,
+  "undeletedAt": 1540257589405,
+  "userConfiguredDeploymentId": "abc123",
+  "oidcTokenClaims": {
+    "iss": "<string>",
+    "sub": "<string>",
+    "scope": "<string>",
+    "aud": "<string>",
+    "owner": "<string>",
+    "owner_id": "<string>",
+    "project": "<string>",
+    "project_id": "<string>",
+    "environment": "<string>",
+    "plan": "<string>"
+  },
+  "connectBuildsEnabled": true,
+  "connectConfigurationId": "<string>",
+  "crons": [
+    {
+      "schedule": "<string>",
+      "path": "<string>"
+    }
+  ],
+  "functions": {},
+  "monorepoManager": "<string>",
+  "passiveConnectConfigurationId": "<string>",
+  "gitRepo": {
+    "namespace": "<string>",
+    "projectId": 123,
+    "type": "gitlab",
+    "url": "<string>",
+    "path": "<string>",
+    "defaultBranch": "<string>",
+    "name": "<string>",
+    "private": true,
+    "ownerType": "team"
+  },
+  "flags": {
+    "definitions": {}
+  },
+  "microfrontends": {
+    "defaultAppProjectName": "<string>",
+    "groupIds": [
+      "<string>"
+    ],
+    "isDefaultApp": true,
+    "defaultRoute": "<string>"
+  },
+  "config": {
+    "functionType": "fluid",
+    "functionMemoryType": "standard",
+    "functionTimeout": 123,
+    "secureComputePrimaryRegion": "<string>",
+    "secureComputeFallbackRegion": "<string>",
+    "version": 123,
+    "isUsingActiveCPU": true
+  },
+  "checks": {
+    "deployment-alias": {
+      "state": "succeeded",
+      "startedAt": 123,
+      "completedAt": 123
+    }
+  }
+}
